@@ -57,3 +57,8 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Enfoque de Desarrollo
+
+Este proyecto ha sido desarrollado con el apoyo de herramientas de Inteligencia Artificial. Mi enfoque no consiste únicamente en generar código mediante IA, sino en comprender profundamente cada sugerencia, analizar su impacto y ajustar la lógica para que se alinee con mis estándares de calidad y las necesidades específicas del desarrollo. Considero que la verdadera potencia reside en la colaboración entre la eficiencia de la IA y el criterio crítico del desarrollador.
+
